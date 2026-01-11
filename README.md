@@ -1,10 +1,10 @@
-# CampusConnect
+# What is CampusConnect?
 
 CampusConnect is a student-centered social platform designed to help students at campus form meaningful connections and friendships in a safe and familiar environment.  
 
 <br>
 
-## 🎯 Project Overview
+## 🎯 How does it fill the gap?
 
 Many students struggle to form social bonds on campus, particularly those who are shy, introverted, or new to the environment. Existing social media platforms like Instagram, TikTok, and Snapchat do not meet the needs of these students, as they focus on influencer content, social hierarchies, and unrealistic standards. These platforms often increase pressure rather than foster genuine relationships.  
 
@@ -14,11 +14,11 @@ CampusConnect addresses this gap by providing a campus-specific platform where s
 
 ## 💡 Features
 
-- **Interest Selection**: Students can select their personal interests to join communities that match their preferences. 
-- **Private Messaging**: Send one-on-one messages to connect on a personal level.  
-- **User-Friendly Interface**: Designed to be intuitive, comfortable, and distraction-free.  
-- **Campus-Specific Environment**: Exclusively for Richfield College students to ensure familiarity and trust.
-- **Admin Dashboard**: Only those who can access to all the activity of the platform, can monitor it.
+- <b>Interest Selection</b>: Students can select their personal interests to join communities that match their preferences. 
+- <b>Private Messaging</b>: Send one-on-one messages to connect on a personal level.  
+- <b>User-Friendly Interface</b>: Designed to be intuitive, comfortable, and distraction-free.  
+- <b>Campus-Specific Environment</b>: Exclusively for Richfield College students to ensure familiarity and trust.
+- <b>Admin Dashboard</b>: Only those who can access to all the activity of the platform, can monitor it.
 
 <br>
 
@@ -29,14 +29,15 @@ CampusConnect is currently in the **launch phase**. We have completed developmen
 <br>
 
 ## 🖥️ Demostration 
-**Welcome to CampusConnect:**<br>
+<b>Welcome to CampusConnect:</b>
+<br>
 <p align ="center">
 <img src= "https://i.imgur.com/AkQXe7u.png" height=25% width=25% alt="CampuConnect"/>
 <img src="https://i.imgur.com/34lKbPh.png" height="40%" width="40%" alt="CampusConnect"/>
 </p>
 
 <br>
-**Login & Signup:**
+<b>Login & Signup:</b>
 <br>
 <p align="center">
   <img src="https://i.imgur.com/kiVrFcs.png" height="40%" width="40%" alt="CampusConnect"/>
@@ -44,14 +45,14 @@ CampusConnect is currently in the **launch phase**. We have completed developmen
 </p>
 
 <br>
-**Timeline:** 
+<b>Timeline:</b>
 <br>
 <p align="center">
   <img src="https://i.imgur.com/vYGBuSl.png" height="50%" width="50%" alt="CampusConnect"/>
 </p>
 
 <br>
-**Adim Dashboard:**
+<b>Admin Dashboard:</b>
 <br>
 <p align = "center">
   <img src="https://i.imgur.com/9xe6LAL.png" height="50%" width="50%" alt="CampusConnect"/>
