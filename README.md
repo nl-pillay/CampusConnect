@@ -1,4 +1,4 @@
-#🧑🏻‍🤝‍🧑🏾What is CampusConnect?
+<h1>🧑🏻‍🤝‍🧑🏾What is CampusConnect?</h1>
 
 CampusConnect is a student-centered social platform designed to help students at campus form meaningful connections and friendships in a safe and familiar environment.  
 
